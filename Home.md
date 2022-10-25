@@ -1,3 +1,4 @@
-https://www108.zippyshare.com/v/KvvPsCV3/file.html
-
-https://www.mediafire.com/file/65jthlyqpc1xevs/Navicat_Keygen_Patch_v6.3.1_By_DFoX.rar/file
+https://www.sendspace.com/file/xbkyr6
+https://www.upload.ee/files/12989123/Navicat_Keygen_Patch_v6.3.2_By_DFoX.7z.html
+https://uptobox.com/xldvxhycoq07
+https://hitf.cc/khFxb28
